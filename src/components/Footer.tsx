@@ -136,7 +136,7 @@ export default function Footer() {
             </p>
             <div className="flex space-x-8">
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/profile.php?id=61589543687163"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 hover:text-amber-400 transition-colors"
